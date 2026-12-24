@@ -34,6 +34,7 @@ public class Gun extends Weapon implements CusComparable<Gun>{
     public Gun(int bullet, int magasine){
         if(magasine < 0){
             this.magasine = 0;
+            magasine = 0;
         }
         else{
             this.magasine = magasine;
